@@ -1,12 +1,53 @@
-# React + Vite
+# 📝 To-Do List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação simples de **lista de tarefas** desenvolvida com **ReactJS + Vite** e **Tailwind CSS**.  
+Permite adicionar, excluir e organizar tarefas de forma prática, com design responsivo e moderno.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- [React](https://react.dev/) (com Vite e plugin SWC)
+- [Tailwind CSS](https://tailwindcss.com/) para estilização
+- JavaScript (ES6+)
+- HTML5 + CSS3
+- Git & GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Funcionalidades
+
+- ➕ Adicionar nova tarefa via botão **+**
+- 📝 Cada tarefa possui **título** e **descrição**
+- ❌ Excluir tarefa individual
+- 📱 Layout **responsivo**:
+  - até 767px → 1 card por linha
+  - ≥768px → 3 cards por linha
+- 🎨 Gradiente animado no título
+- ⚡ Interface rápida com **Vite**
+
+---
+
+## 📷 Prévia
+
+![Demonstração do projeto](src/assets/demo.gif)
+
+---
+
+## 🧰 Pré-requisitos
+
+- **Node.js** ≥ 20.19 **ou** ≥ 22.12  
+  Verifique: `node -v`
+- **npm** ≥ 10  
+  Verifique: `npm -v`
+
+---
+
+## ▶️ Executar em desenvolvimento
+
+```bash
+# 1) Instale as dependências
+npm install
+
+# 2) Rode o servidor de desenvolvimento (Vite)
+npm run dev
