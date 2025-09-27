@@ -11,7 +11,7 @@ Permite adicionar, excluir e organizar tarefas de forma prática, com design res
 - [Tailwind CSS](https://tailwindcss.com/) para estilização
 - JavaScript (ES6+)
 - HTML5 + CSS3
-- Git & GitHub
+
 
 ---
 
